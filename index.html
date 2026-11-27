@@ -433,6 +433,65 @@ html,body{background:#EFE7DA!important}
   .tsa .prod{padding-left:13px;padding-right:13px}
   .tsa .price-fl{right:9px;font-size:10px;padding:5px 8px}
 }
+/* Right arrow icon for every CTA */
+.tsa .btn{gap:10px!important}
+.tsa .btn-arrow{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;font-size:22px;line-height:1;font-weight:900;transition:transform .18s ease}
+.tsa a.btn:hover .btn-arrow{transform:translateX(3px)}
+
+/* Fixed bottom CTA: points to price section, not directly to checkout */
+.tsa .floating-join{
+  position:fixed!important;z-index:10020!important;left:50%!important;right:auto!important;
+  bottom:calc(12px + env(safe-area-inset-bottom))!important;transform:translateX(-50%)!important;
+  width:calc(100% - 28px)!important;max-width:402px!important;min-height:54px!important;
+  display:flex!important;align-items:center!important;justify-content:center!important;gap:10px!important;
+  padding:13px 18px!important;border:2px solid #1A1208!important;border-radius:14px!important;
+  background:#E8420A!important;color:#fff!important;text-decoration:none!important;
+  font-family:'DM Sans',Arial,sans-serif!important;font-size:16px!important;font-weight:900!important;
+  line-height:1.2!important;box-shadow:0 4px 0 #1A1208,0 8px 22px rgba(26,18,8,.2)!important;
+}
+.tsa .floating-join .btn-arrow{font-size:23px}
+.tsa{padding-bottom:86px!important}
+@media(max-width:360px){
+ .tsa .mentor{grid-template-columns:minmax(78px,29%) minmax(0,1fr);column-gap:10px!important;padding:13px 10px!important}
+ .tsa .mentor .m-img{max-width:96px!important}
+ .tsa .mentor>p{font-size:11.5px!important}
+ .tsa .prod:not(.prod-bonus) .p-body{grid-template-columns:minmax(78px,29%) minmax(0,1fr)!important;gap:9px!important}
+ .tsa .prod:not(.prod-bonus) .p-media{max-width:96px!important}
+ .tsa .prod:not(.prod-bonus) .p-desc{font-size:11.5px!important}
+}
+@media(prefers-reduced-motion:reduce){.tsa .btn-arrow{transition:none}}
+
+/* Floating CTA compact di bawah, mengikuti LP versi singkat */
+.tsa .floating-join{display:none!important}
+.tsa .floating-cta{
+  position:fixed!important;z-index:999999!important;left:50%!important;right:auto!important;
+  bottom:0!important;top:auto!important;transform:translateX(-50%)!important;
+  width:min(430px,100%)!important;max-width:430px!important;
+  box-sizing:border-box!important;padding:10px 14px calc(10px + env(safe-area-inset-bottom))!important;
+  background:rgba(255,251,245,.97)!important;border-top:1px solid #dfd4c5!important;
+  box-shadow:0 -4px 18px rgba(26,18,8,.12)!important;
+  display:flex!important;align-items:center!important;gap:12px!important;
+  border-radius:0!important;min-height:0!important;
+}
+.tsa .floating-cta .floating-copy{
+  flex:1!important;min-width:0!important;font-size:11px!important;line-height:1.25!important;
+  color:var(--muted,#6b6258)!important;text-align:left!important;font-weight:500!important;
+}
+.tsa .floating-cta .floating-copy strong{
+  display:block!important;color:var(--ink,#1A1208)!important;font-size:16px!important;font-weight:900!important;
+}
+.tsa .floating-cta a{
+  flex:0 0 auto!important;display:inline-flex!important;align-items:center!important;gap:7px!important;
+  background:var(--yellow,#FFD84D)!important;color:var(--ink,#1A1208)!important;
+  border:1.5px solid var(--ink,#1A1208)!important;border-radius:999px!important;
+  padding:11px 15px!important;text-decoration:none!important;font-size:13px!important;
+  font-weight:900!important;line-height:1.15!important;box-shadow:0 3px 0 var(--ink,#1A1208)!important;
+  white-space:nowrap!important;animation:none!important;
+}
+.tsa{padding-bottom:82px!important}
+@media(min-width:600px){
+ .tsa .floating-cta{bottom:14px!important;border:1px solid #dfd4c5!important;border-radius:14px!important}
+}
 
 </style>
 
