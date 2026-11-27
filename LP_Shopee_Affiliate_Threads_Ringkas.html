@@ -1,0 +1,213 @@
+<!-- LP ringkas Shopee Affiliate via Threads | HTML block untuk Scalev -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,700;0,800;1,700;1,800&display=swap');
+.tsa{--ink:#1A1208;--orange:#E8420A;--yellow:#FFD84D;--cream:#F7F1E7;--muted:#665B4E;max-width:430px;width:100%;margin:0 auto;background:#FFFBF5;color:var(--ink);font-family:"DM Sans",Arial,sans-serif;line-height:1.55;overflow-x:clip;padding-bottom:88px}
+.tsa *{box-sizing:border-box}
+.tsa section{padding:34px 18px}
+.tsa h1,.tsa h2,.tsa h3,.tsa p,.tsa ul,.tsa figure{margin-top:0}
+.tsa .hero{text-align:center;padding-top:34px;background:radial-gradient(circle at 85% 12%,rgba(232,66,10,.10),transparent 48%),#FFFBF5}
+.tsa .h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(29px,7.2vw,35px);line-height:1.12;font-weight:800;letter-spacing:-.4px;margin:0 auto 12px}
+.tsa em{color:var(--orange);font-style:italic}
+.tsa .sub{font-size:15px;line-height:1.55;color:#514638;max-width:360px;margin:0 auto 18px}
+.tsa .hero-proof{width:100%;border:2px solid var(--ink);border-radius:14px;box-shadow:4px 4px 0 var(--ink);display:block;margin:18px auto 0}
+.tsa .btn{display:block;text-align:center;text-decoration:none!important;background:var(--orange);color:#fff!important;border:2px solid var(--ink);border-radius:13px;box-shadow:4px 4px 0 var(--ink);padding:14px 16px;font-weight:900;font-size:16px;margin:18px auto 0}
+.tsa .micro{font-size:12px;color:var(--muted);margin:10px 0 0}
+.tsa .pain,.tsa .testi,.tsa .faq{background:#FAF6F0}
+.tsa .h2{font-family:"Playfair Display",Georgia,serif;font-size:25px;line-height:1.2;font-weight:800;text-align:center;margin:0 0 16px}
+.tsa .intro{font-size:15px;color:#514638;text-align:center;margin:0 auto 18px;max-width:370px}
+.tsa .pain-list,.tsa .who{list-style:none;padding:0;margin:18px 0;display:grid;gap:9px}
+.tsa .pain-list li,.tsa .who li{background:#fff;border:1.5px solid var(--ink);border-radius:12px;padding:11px 13px;font-size:14px;font-weight:650}
+.tsa .callout{background:#FFF0D0;border-left:4px solid var(--orange);padding:13px 14px;border-radius:9px;font-size:14px;margin:16px 0}
+.tsa .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0}
+.tsa .gallery img{display:block;width:100%;height:auto;border:1.5px solid var(--ink);border-radius:10px;background:#fff}
+.tsa .mentor-grid{display:grid;grid-template-columns:1fr;gap:10px}
+.tsa .mentor-card,.tsa .facility,.tsa .bonus,.tsa .price-card{border:1.5px solid var(--ink);border-radius:13px;background:#fff;padding:14px;box-shadow:3px 3px 0 var(--ink)}
+.tsa .mentor-card strong{display:block;font-size:17px}
+.tsa .mentor-card span{font-size:13px;color:var(--muted)}
+.tsa .testi-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tsa .testi-grid img{width:100%;height:auto;display:block;border:1.5px solid var(--ink);border-radius:10px;background:#fff}
+.tsa .facility-list{display:grid;gap:11px}
+.tsa .facility h3,.tsa .bonus h3{font-size:16px;line-height:1.3;margin:0 0 5px}
+.tsa .facility p,.tsa .bonus p{font-size:13.5px;line-height:1.5;color:#514638;margin:0}
+.tsa .facility .value,.tsa .bonus .value{font-size:11px;font-weight:800;color:var(--orange);display:block;margin-bottom:5px}
+.tsa .facility img,.tsa .bonus img{display:block;width:100%;height:auto;max-height:210px;object-fit:contain;border-radius:9px;margin:0 0 10px;background:#fff}
+.tsa .bonus-wrap{display:grid;gap:10px;margin-top:12px}
+.tsa .who li{position:relative;padding-left:37px}
+.tsa .who li:before{content:"✓";position:absolute;left:13px;top:10px;color:var(--orange);font-weight:900}
+.tsa .price{background:#FFF7E6}
+.tsa .price-card{padding:18px;background:#fff}
+.tsa .total-value{text-align:center;color:var(--muted);font-size:13px;margin:0 0 4px}
+.tsa .price-title{text-align:center;font-size:16px;font-weight:800;margin:0 0 8px}
+.tsa .price-now{text-align:center;font-family:"Playfair Display",Georgia,serif;font-size:54px;font-weight:800;line-height:1.1;color:var(--orange);margin:8px 0}
+.tsa .price-note{text-align:center;font-size:13px;color:#514638;margin:0}
+.tsa .included{list-style:none;padding:0;margin:14px 0;display:grid;gap:7px}
+.tsa .included li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed #ddd1bf;padding-bottom:7px;font-size:12.5px}
+.tsa .included b{white-space:nowrap}
+.tsa .deadline{font-size:12px;text-align:center;color:#7B3A18;margin:12px 0 0}
+.tsa .faq-list{display:grid;gap:9px}
+.tsa details{background:#fff;border:1.5px solid var(--ink);border-radius:11px}
+.tsa summary{cursor:pointer;list-style:none;padding:13px 14px;font-size:14px;font-weight:750}
+.tsa summary::-webkit-details-marker{display:none}
+.tsa summary:after{content:"+";float:right;color:var(--orange);font-size:19px}
+.tsa details[open] summary:after{content:"−"}
+.tsa .answer{padding:0 14px 13px;color:#514638;font-size:13.5px}
+.tsa .closing{text-align:center}
+.tsa .closing p{font-size:14px;color:#514638}
+.tsa .foot{text-align:center;font-size:11px;color:var(--muted);padding:18px}
+.tsa .floating-cta{position:fixed;z-index:999999;left:50%;bottom:0;transform:translateX(-50%);width:min(430px,100%);padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(255,251,245,.97);border-top:1px solid #dfd4c5;box-shadow:0 -4px 18px rgba(26,18,8,.12);display:flex;align-items:center;gap:12px}
+.tsa .floating-copy{flex:1;min-width:0;font-size:11px;line-height:1.25;color:var(--muted)}
+.tsa .floating-copy strong{display:block;color:var(--ink);font-size:16px}
+.tsa .floating-cta a{flex:0 0 auto;display:inline-block;background:var(--yellow);color:var(--ink)!important;border:1.5px solid var(--ink);border-radius:999px;padding:11px 15px;text-decoration:none!important;font-size:13px;font-weight:900;box-shadow:0 3px 0 var(--ink)}
+.tsa #penawaran-utama{scroll-margin-top:18px}
+@media(min-width:600px){.tsa{border-left:1px solid #e8dfd3;border-right:1px solid #e8dfd3}.tsa .floating-cta{bottom:14px;border:1px solid #dfd4c5;border-radius:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
+</style>
+
+<div class="tsa">
+  <!-- Hook headline sengaja dipertahankan -->
+  <section class="hero">
+    <h1 class="h1">IRT Bisa <em>Banjir Komisi</em><br>Shopee Affiliate<br>Modal Nulis<br>Sambil Rebahan!</h1>
+    <p class="sub">Strategi ubah tulisan di Threads jadi komisi ratusan ribu sampai jutaan rupiah per hari.</p>
+    <img class="hero-proof" src="https://cdn.scalev.com/uploads/1795329590/JIc-PG6z8cTE7rKrdUSS-Q/1795329590288-14.webp" alt="Testimoni hasil peserta Shopee Affiliate" fetchpriority="high">
+    <a class="btn" href="#penawaran-utama">Mak, Aku Mau Belajar Strateginya</a>
+    <p class="micro">Belajar dari HP • Tanpa perlu produksi video sendiri</p>
+  </section>
+
+  <section class="pain">
+    <h2 class="h2">Maakk... Punya penghasilan sendiri di sela urus rumah, siapa yang nggak mau? 😋</h2>
+    <p class="intro">Tapi kalau jadi affiliate harus punya produk, rekam video, edit, dan mikir ide konten tiap hari… duh, keburu capek duluan.</p>
+    <ul class="pain-list">
+      <li>Harus punya produk untuk direview?</li>
+      <li>Harus rekam dan edit video sendiri?</li>
+      <li>Harus mikirin ide konten setiap hari?</li>
+    </ul>
+    <div class="callout"><strong>Tenang, Mak.</strong> Ada cara belajar Shopee Affiliate lewat tulisan di Threads. Mak bisa belajar menyusun konten dan mempromosikan link produk tanpa harus membuat video sendiri.</div>
+    <div class="gallery">
+      <img src="https://cdn.scalev.com/uploads/1795329590/JIc-PG6z8cTE7rKrdUSS-Q/1795329590288-14.webp" alt="Testimoni hasil peserta Shopee Affiliate 1" loading="lazy">
+      <img src="https://cdn.scalev.com/uploads/1795329582/sgqW33OLQjr0XHfbOjcwDQ/1795329581639-13.webp" alt="Testimoni hasil peserta Shopee Affiliate 2" loading="lazy">
+    </div>
+    <a class="btn" href="#penawaran-utama">Aku Mau Lihat Isi Kelasnya</a>
+  </section>
+
+  <section>
+    <h2 class="h2">Belajar dari mentor yang sudah praktik langsung</h2>
+    <p class="intro">Mak akan belajar dari 3 praktisi yang berbagi strategi dan pengalaman menjalankan Threads Affiliate.</p>
+    <div class="mentor-grid">
+      <div class="mentor-card"><strong>Mak Adienda</strong><span>Komisi 2 digit dari Threads Affiliate</span></div>
+      <div class="mentor-card"><strong>Mak Rinanti</strong><span>Mentor dan praktisi Threads Affiliate</span></div>
+      <div class="mentor-card"><strong>Kak Sarah</strong><span>Mentor dan praktisi Threads Affiliate</span></div>
+    </div>
+  </section>
+
+  <section class="testi">
+    <h2 class="h2">Bukan cuma mentornya, peserta juga mulai praktik!</h2>
+    <p class="intro">Ini beberapa dokumentasi testimoni peserta. Hasil tiap orang bisa berbeda dan tidak dijamin.</p>
+    <div class="testi-grid">
+      <img src="https://cdn.scalev.com/uploads/1795329567/QUb2RJKjBpB2rnYwOSIOdw/1795329566728-12.webp" alt="Testimoni peserta 3" loading="lazy">
+      <img src="https://cdn.scalev.com/uploads/1795329555/el6ioc__TN44f7ymfnuyUA/1795329555099-11.webp" alt="Testimoni peserta 4" loading="lazy">
+      <img src="https://cdn.scalev.com/uploads/1795329545/nEO003ewG3Q16-ft1vKUJA/1795329544780-10.webp" alt="Testimoni peserta 5" loading="lazy">
+      <img src="https://cdn.scalev.com/uploads/1795276313/Gjm00wCwENuzCOgmE1E8ug/1795276314288-Untitled-design-(30).webp" alt="Testimoni peserta 6" loading="lazy">
+    </div>
+  </section>
+
+  <section>
+    <h2 class="h2">Apa yang akan Mak pelajari?</h2>
+    <p class="intro">Belajar menyusun konten Threads dengan lebih terarah, menarik perhatian pembaca, dan mempromosikan link produk affiliate.</p>
+    <div class="callout">Semua dirangkum dalam satu paket: <strong>5 fasilitas utama + 3 bonus eksklusif.</strong></div>
+    <div class="facility-list">
+      <article class="facility">
+        <span class="value">Fasilitas 1 · Senilai Rp299.000</span>
+        <h3>E-Course Shopee Affiliate via Threads</h3>
+        <p>Panduan belajar dari dasar, termasuk cara menyusun tulisan dan mempromosikan produk affiliate.</p>
+      </article>
+      <article class="facility">
+        <span class="value">Fasilitas 2 · Senilai Rp198.000</span>
+        <h3>Rekaman materi 3 mentor + catatan tertulis</h3>
+        <p>Bisa ditonton ulang atau dibaca kapan saja, menyesuaikan waktu luang Mak.</p>
+      </article>
+      <article class="facility">
+        <img src="https://cdn.lynkid.my.id/draft-products/21-10-2026/1792559493318_7041388.jpeg?format=webp" alt="Tampilan GEMS AI Content Assistant" loading="lazy">
+        <span class="value">Fasilitas 3 · Senilai Rp150.000</span>
+        <h3>GEMS — AI Content Assistant</h3>
+        <p>Bantu mencari ide dan membuat draft konten dari informasi produk.</p>
+      </article>
+      <article class="facility">
+        <img src="https://cdn.lynkid.my.id/draft-products/21-10-2026/1792559511524_4945756.jpeg?format=webp" alt="Template Framework Utas" loading="lazy">
+        <span class="value">Fasilitas 4 · Senilai Rp100.000</span>
+        <h3>Template Framework Utas</h3>
+        <p>Contoh pola tulisan yang bisa Mak sesuaikan dengan produk yang dipromosikan.</p>
+      </article>
+      <article class="facility">
+        <span class="value">Fasilitas 5 · Senilai Rp250.000</span>
+        <h3>Pendampingan Grup WhatsApp 30 Hari</h3>
+        <p>Tempat bertanya dan mendapatkan arahan saat mulai praktik.</p>
+      </article>
+    </div>
+    <h2 class="h2" style="margin-top:28px">Ditambah 3 bonus eksklusif</h2>
+    <div class="bonus-wrap">
+      <article class="bonus"><span class="value">Bonus 1 · Senilai Rp199.000</span><h3>Tiket Live Webinar Batch 2 — 4 Desember 2026</h3><p>Live class dan sesi tanya jawab bersama mentor.</p></article>
+      <article class="bonus"><span class="value">Bonus 2 · Senilai Rp155.000</span><h3>AI Plugin GPT “Pabrik Foto Produk”</h3><p>Bantu membuat gambar produk dengan AI.</p></article>
+      <article class="bonus"><span class="value">Bonus 3 · Senilai Rp199.000</span><h3>Live Webinar “Meta Ads x Shopee Affiliate”</h3><p>Belajar dasar setup Meta Ads untuk Shopee Affiliate.</p></article>
+    </div>
+    <p class="micro" style="text-align:center">Bonus webinar tersedia sesuai periode dan ketentuan promo yang berlaku.</p>
+    <a class="btn" href="#penawaran-utama">Mak, Aku Mau Dapat Paket Lengkapnya</a>
+  </section>
+
+  <section class="pain">
+    <h2 class="h2">Kelas ini cocok buat Mak yang…</h2>
+    <ul class="who">
+      <li>Ibu rumah tangga atau working mom yang ingin punya penghasilan tambahan.</li>
+      <li>Pemula yang masih bingung mulai Shopee Affiliate dari mana.</li>
+      <li>Nggak pede tampil di kamera atau nggak mau repot bikin video.</li>
+      <li>Sudah affiliate dan ingin mencoba Threads sebagai channel tambahan.</li>
+    </ul>
+    <p class="intro"><strong>Nggak perlu menunggu punya banyak followers.</strong> Mak bisa belajar dan praktik dari HP, sesuai waktu yang tersedia.</p>
+  </section>
+
+  <section class="price" id="penawaran-utama">
+    <h2 class="h2">Paket lengkap untuk mulai belajar</h2>
+    <div class="price-card">
+      <p class="total-value">Total nilai fasilitas dan bonus</p>
+      <p class="price-title"><s>Rp1.550.000</s></p>
+      <p class="price-note">Khusus periode promo ini, Mak cukup bayar:</p>
+      <p class="price-now">Rp99.000</p>
+      <ul class="included">
+        <li><span>E-Course Shopee Affiliate via Threads</span><b>✓</b></li>
+        <li><span>Rekaman 3 mentor + catatan</span><b>✓</b></li>
+        <li><span>GEMS AI Content Assistant</span><b>✓</b></li>
+        <li><span>Template Framework Utas</span><b>✓</b></li>
+        <li><span>Grup WhatsApp 30 hari</span><b>✓</b></li>
+        <li><span>3 bonus eksklusif</span><b>✓</b></li>
+      </ul>
+      <p class="price-note">Akses e-course dan link grup WA dikirim setelah konfirmasi pembayaran.</p>
+      <a class="btn" href="https://global.myscalev.com/threads-shopee-aff-mastery">Mak, Aku Mau Join E-Course</a>
+      <p class="deadline">Bonus webinar mengikuti periode promo sampai 4 Desember 2026.</p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2 class="h2">Yang sering ditanyakan</h2>
+    <div class="faq-list">
+      <details><summary>Mak masih pemula dan gaptek, bisa ikut?</summary><div class="answer">Bisa. Materi disusun untuk membantu belajar dari dasar dan bisa dipelajari sesuai waktu luang.</div></details>
+      <details><summary>Kalau followers Threads masih sedikit, bisa ikut?</summary><div class="answer">Bisa. Kelas membahas strategi membuat konten dan menjangkau audiens melalui Threads. Hasil jangkauan dan komisi tidak bisa dijamin.</div></details>
+      <details><summary>Harus bikin video atau tampil di kamera?</summary><div class="answer">Strategi yang dipelajari berfokus pada konten tulisan di Threads, jadi Mak tidak harus membuat video untuk menjalankan metode ini.</div></details>
+      <details><summary>Kalau praktik lalu bingung, ada tempat bertanya?</summary><div class="answer">Ada grup WhatsApp pendampingan selama 30 hari sesuai fasilitas program.</div></details>
+      <details><summary>Apakah pasti langsung dapat komisi?</summary><div class="answer">Tidak ada jaminan penghasilan. Hasil setiap peserta berbeda, tergantung produk, strategi, konsistensi, dan faktor lainnya.</div></details>
+      <details><summary>Ada garansi?</summary><div class="answer">Garansi yang tercantum pada materi penawaran: uang kembali 100% jika akses kelas tidak terkirim dalam 24 jam setelah pembayaran. Pastikan ketentuan lengkapnya sesuai syarat resmi program.</div></details>
+    </div>
+  </section>
+
+  <section class="closing">
+    <h2 class="h2">Yuk, mulai belajar strategi Shopee Affiliate lewat Threads!</h2>
+    <p>Mak nggak harus langsung jago. Mulai dengan belajar, praktik, dan evaluasi langkah demi langkah.</p>
+    <a class="btn" href="#penawaran-utama">Lihat Penawaran Rp99.000</a>
+  </section>
+  <div class="foot">© 2026 E-Course Shopee Affiliate via Threads</div>
+
+  <!-- Floating button selalu menuju bagian harga, bukan checkout -->
+  <div class="floating-cta" aria-label="Akses penawaran">
+    <div class="floating-copy">Paket belajar + bonus promo<strong>Rp99.000</strong></div>
+    <a href="#penawaran-utama">Lihat Harga ↓</a>
+  </div>
+</div>
