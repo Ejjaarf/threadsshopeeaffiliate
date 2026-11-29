@@ -39,6 +39,11 @@
 .tsa .btn-y:hover{background:#FFCB1F}
 .tsa .btn-y:active{box-shadow:1px 1px 0 var(--orange)}
 .tsa .btn-wrap{margin-top:24px}
+.tsa .btn {position: relative;display: flex;align-items: center;justify-content: center;gap: 12px;}
+.tsa .btn::after {content: "➜";display: inline-block;color: var(--yellow);font-size: 24px;font-weight: 900;line-height: 1;animation: tsa-btn-arrow 0.8s ease-in-out infinite alternate;}
+@keyframes tsa-btn-arrow {from {transform: translateX(0);}to {transform: translateX(7px);}}
+.tsa .btn-y::after {color: var(--ink);}
+
 
 /* hero */
 .tsa .hero{padding:88px 20px 44px;text-align:center}
