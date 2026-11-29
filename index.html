@@ -273,6 +273,83 @@ html:has(.tsa) body{margin:0}
 @keyframes tsa-arrow-nudge{0%,100%{transform:translateY(0)}50%{transform:translateY(3px)}}
 @media(max-width:380px){.tsa .hero{padding-top:88px}.floating-join{top:8px;top:calc(env(safe-area-inset-top, 0px) + 8px);margin-top:0;width:calc(100vw - 14px);gap:7px;padding:7px 8px}.floating-copy{font-size:10px}.floating-copy strong{font-size:13px}.floating-join a{font-size:12px;padding:10px 11px}.tsa .income-gallery{gap:9px}.tsa .income-card img{height:160px}.tsa .income-card.income-portrait img{height:195px}.tsa .masonry{gap:8px;margin-left:-8px!important;margin-right:-8px!important}.tsa .m-name{font-size:23px}}
 @media(prefers-reduced-motion:reduce){.floating-join a,.floating-arrow,.tsa .final .cta-arrow,.tsa .btn:after,.tsa .final:after{animation:none!important}}
+  
+/* Hilangkan lapisan putih yang menutupi layar */
+.floating-scroll-mask {
+  display: none !important;
+}
+
+/* Floating CTA responsif */
+.floating-join {
+  position: fixed !important;
+  z-index: 999999 !important;
+
+  top: auto !important;
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 10px) !important;
+
+  left: 50% !important;
+  right: auto !important;
+  transform: translateX(-50%) !important;
+
+  width: calc(100% - 24px) !important;
+  max-width: 420px !important;
+  min-height: 0 !important;
+  height: auto !important;
+
+  padding: 9px 10px !important;
+  box-sizing: border-box !important;
+
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 8px !important;
+
+  border-radius: 14px !important;
+  background: #fff !important;
+  box-shadow: 0 4px 18px rgba(0,0,0,.18) !important;
+
+  pointer-events: none !important;
+}
+
+/* Teks */
+.floating-join .floating-copy {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  font-size: 11px !important;
+  line-height: 1.3 !important;
+  overflow-wrap: break-word;
+}
+
+/* Tombol */
+.floating-join a {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  max-width: 48% !important;
+  box-sizing: border-box !important;
+  white-space: nowrap !important;
+  padding: 10px 12px !important;
+  font-size: 13px !important;
+  pointer-events: auto !important;
+}
+
+/* Panah */
+.floating-join .floating-arrow {
+  width: 15px !important;
+  height: 15px !important;
+  flex-shrink: 0 !important;
+}
+
+@media (max-width: 360px) {
+  .floating-join .floating-copy {
+    font-size: 10px !important;
+  }
+
+  .floating-join a {
+    font-size: 12px !important;
+    padding: 9px 10px !important;
+  }
+}
+
 
 
 /* testimoni: 2 kolom tetap (kiri & kanan) di semua device, tinggi seimbang */
