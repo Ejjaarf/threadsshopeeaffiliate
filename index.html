@@ -39,10 +39,26 @@
 .tsa .btn-y:hover{background:#FFCB1F}
 .tsa .btn-y:active{box-shadow:1px 1px 0 var(--orange)}
 .tsa .btn-wrap{margin-top:24px}
-.tsa .btn {position: relative;display: flex;align-items: center;justify-content: center;gap: 12px;}
-.tsa .btn::after {content: "➜";display: inline-block;color: var(--yellow);font-size: 24px;font-weight: 900;line-height: 1;animation: tsa-btn-arrow 0.8s ease-in-out infinite alternate;}
-@keyframes tsa-btn-arrow {from {transform: translateX(0);}to {transform: translateX(7px);}}
-.tsa .btn-y::after {color: var(--ink);}
+
+.tsa .btn .tsa-btn-arrow {
+  display: inline-block;
+  color: var(--yellow);
+  font-size: 23px;
+  font-weight: 900;
+  line-height: 1;
+  margin-left: 8px;
+  vertical-align: middle;
+  animation: tsa-btn-arrow-move 0.7s ease-in-out infinite alternate;
+}
+
+.tsa .btn-y .tsa-btn-arrow {
+  color: var(--ink);
+}
+
+@keyframes tsa-btn-arrow-move {
+  from { transform: translateX(0); }
+  to { transform: translateX(7px); }
+}
 
 
 /* hero */
@@ -497,7 +513,8 @@ html,body{background:#EFE7DA!important}
     </div>
 
     <h2 class="giliran">Sekarang giliran kamu <em>belajar strateginya!</em></h2>
-    <div class="btn-wrap"><a class="btn" href="#penawaran-utama">Aku Mau Belajar Strateginya</a></div>
+    <div class="btn-wrap"><a class="btn" href="#penawaran-utama">Aku Mau Belajar Strateginya <span class="tsa-btn-arrow">➜</span></a></div>
+
     <p style="font-size:12px;color:var(--muted,#5A4C3E);margin-top:10px;text-align:center">*Daftar sebelum 4 Des: Gratis Live Webinar &amp; Meta Ads.</p>
   </section>
 
