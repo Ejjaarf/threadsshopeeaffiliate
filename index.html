@@ -802,6 +802,155 @@ html,body{background:#EFE7DA!important}
     <p class="big">Rp99.000</p>
     <div class="instan"><strong><svg class="ico" aria-hidden="true" focusable="false"><use href="#tsa-i-zap"></use></svg> Termasuk 5 Fasilitas Utama + 3 Bonus Eksklusif</strong>Akses e-course &amp; link grup WA langsung dikirim setelah konfirmasi.<br>Amankan akses &amp; bonus eksklusif sebelum <strong>4 Desember 2026</strong>.</div>
     <div class="btn-wrap"><a class="btn btn-y" href="https://global.myscalev.com/threads-shopee-aff-mastery">Join E-Coursenya Sekarang <span class="tsa-btn-arrow">➜</span></a></div>
+    
+<div class="bonus-countdown">
+  <div class="bonus-title">BONUS HANGUS DALAM</div>
+
+  <div class="bonus-timer" id="bonusTimer">
+    <div class="bonus-unit">
+      <span id="bonusDays">00</span>
+      <small>HARI</small>
+    </div>
+    <div class="bonus-separator">:</div>
+    <div class="bonus-unit">
+      <span id="bonusHours">00</span>
+      <small>JAM</small>
+    </div>
+    <div class="bonus-separator">:</div>
+    <div class="bonus-unit">
+      <span id="bonusMinutes">00</span>
+      <small>MENIT</small>
+    </div>
+    <div class="bonus-separator">:</div>
+    <div class="bonus-unit">
+      <span id="bonusSeconds">00</span>
+      <small>DETIK</small>
+    </div>
+  </div>
+
+  <div class="bonus-deadline">
+    Batas bonus: 4 Desember 2026 • 18.00 WIB
+  </div>
+</div>
+
+<style>
+.bonus-countdown {
+  width: 100%;
+  max-width: 480px;
+  margin: 20px auto;
+  padding: 18px 12px;
+  box-sizing: border-box;
+  background: #1A1208;
+  border: 2px solid #FFD84D;
+  border-radius: 16px;
+  text-align: center;
+  font-family: "DM Sans", system-ui, sans-serif;
+}
+
+.bonus-title {
+  color: #FFD84D;
+  font-size: 17px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  margin-bottom: 14px;
+}
+
+.bonus-timer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 7px;
+}
+
+.bonus-unit {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 3px;
+  background: #fff;
+  border-radius: 10px;
+}
+
+.bonus-unit span {
+  display: block;
+  color: #1A1208;
+  font-size: clamp(23px, 6vw, 34px);
+  font-weight: 900;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.bonus-unit small {
+  display: block;
+  color: #8A6A16;
+  font-size: 9px;
+  font-weight: 800;
+  margin-top: 5px;
+}
+
+.bonus-separator {
+  color: #FFD84D;
+  font-size: 22px;
+  font-weight: 900;
+}
+
+.bonus-deadline {
+  color: #fff;
+  font-size: 11px;
+  margin-top: 13px;
+  opacity: .85;
+}
+
+@media (max-width: 360px) {
+  .bonus-countdown {
+    padding: 15px 8px;
+  }
+  .bonus-timer {
+    gap: 4px;
+  }
+  .bonus-unit {
+    padding: 9px 2px;
+  }
+}
+</style>
+
+<script>
+(function () {
+  const deadline = new Date("2026-12-04T18:00:00+07:00").getTime();
+
+  const days = document.getElementById("bonusDays");
+  const hours = document.getElementById("bonusHours");
+  const minutes = document.getElementById("bonusMinutes");
+  const seconds = document.getElementById("bonusSeconds");
+  const timer = document.getElementById("bonusTimer");
+
+  if (!days || !hours || !minutes || !seconds || !timer) return;
+
+  function updateBonusTimer() {
+    const remaining = deadline - Date.now();
+
+    if (remaining <= 0) {
+      days.textContent = "00";
+      hours.textContent = "00";
+      minutes.textContent = "00";
+      seconds.textContent = "00";
+      timer.innerHTML = '<div style="color:#FFD84D;font-weight:900;font-size:20px;padding:12px">BONUS TELAH BERAKHIR</div>';
+      return;
+    }
+
+    days.textContent = String(Math.floor(remaining / 86400000)).padStart(2, "0");
+    hours.textContent = String(Math.floor((remaining % 86400000) / 3600000)).padStart(2, "0");
+    minutes.textContent = String(Math.floor((remaining % 3600000) / 60000)).padStart(2, "0");
+    seconds.textContent = String(Math.floor((remaining % 60000) / 1000)).padStart(2, "0");
+  }
+
+  updateBonusTimer();
+  const interval = setInterval(() => {
+    updateBonusTimer();
+    if (Date.now() >= deadline) clearInterval(interval);
+  }, 1000);
+})();
+</script>
+
   </section>
 
   <!-- ===== 10. FAQ ===== -->
